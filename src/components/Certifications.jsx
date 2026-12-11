@@ -1,5 +1,3 @@
-import { motion } from "framer-motion";
-
 function Certifications() {
   const certifications = [
     {
@@ -26,41 +24,18 @@ function Certifications() {
   ];
 
   return (
-    <section id="certifications">
-      <motion.h2
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-      >
-        Certifications & Achievements
-      </motion.h2>
+    <section id="certifications" tabIndex={-1}>
+      <h2>Certifications & Achievements</h2>
 
       <div className="projects-grid">
-        {certifications.map((cert, index) => (
-          <motion.div
-            key={index}
-            className="card"
-            initial={{ opacity: 0, y: 50 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{
-              duration: 0.5,
-              delay: index * 0.15,
-            }}
-          >
+        {certifications.map((cert) => (
+          <article className="card" key={cert.title}>
             <h3>{cert.title}</h3>
 
-            <p
-              style={{
-                color: "#38bdf8",
-                margin: "10px 0",
-                fontWeight: "bold",
-              }}
-            >
-              {cert.issuer}
-            </p>
+            <p className="card-kicker">{cert.issuer}</p>
 
             <p>{cert.description}</p>
-          </motion.div>
+          </article>
         ))}
       </div>
     </section>

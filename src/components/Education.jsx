@@ -1,5 +1,3 @@
-import { motion } from "framer-motion";
-
 function Education() {
   const education = [
     {
@@ -27,50 +25,20 @@ function Education() {
   ];
 
   return (
-    <section id="education">
-      <motion.h2
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-      >
-        Education
-      </motion.h2>
+    <section id="education" tabIndex={-1}>
+      <h2>Education</h2>
 
       <div className="projects-grid">
-        {education.map((item, index) => (
-          <motion.div
-            key={index}
-            className="card"
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 0.5,
-              delay: index * 0.2,
-            }}
-          >
+        {education.map((item) => (
+          <article className="card" key={item.title}>
             <h3>{item.title}</h3>
 
-            <p
-              style={{
-                color: "#38bdf8",
-                fontWeight: "bold",
-                marginTop: "10px",
-              }}
-            >
-              {item.institute}
-            </p>
+            <p className="card-kicker">{item.institute}</p>
 
-            <p
-              style={{
-                color: "#94a3b8",
-                margin: "10px 0",
-              }}
-            >
-              {item.period}
-            </p>
+            <p className="card-period">{item.period}</p>
 
             <p>{item.description}</p>
-          </motion.div>
+          </article>
         ))}
       </div>
     </section>

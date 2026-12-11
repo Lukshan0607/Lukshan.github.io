@@ -1,6 +1,6 @@
 function Experience() {
   return (
-    <section id="experience">
+    <section id="experience" tabIndex={-1}>
       <div className="section-header">
         <h2>Experience</h2>
       </div>

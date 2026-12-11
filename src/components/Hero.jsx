@@ -1,6 +1,6 @@
 import profile from "../assets/profile.jpg";
 import cv from "../assets/cv.pdf";
-import { FaArrowDown, FaDownload, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaArrowRight, FaDownload, FaGithub, FaLinkedin } from "react-icons/fa";
 import { useReducedMotion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
 
@@ -39,8 +39,8 @@ function Hero() {
             </span>
           </p>
           <div className="hero-actions">
-            <a href="#projects" className="btn btn-primary">
-              View projects <FaArrowDown aria-hidden="true" />
+            <a href="#work" className="btn btn-primary">
+              View projects <FaArrowRight aria-hidden="true" />
             </a>
             <a href={cv} className="btn btn-secondary" download>
               <FaDownload aria-hidden="true" /> Download CV

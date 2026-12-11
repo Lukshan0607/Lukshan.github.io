@@ -1,15 +1,16 @@
 import { useState } from "react";
+import { FaMoon, FaSun } from "react-icons/fa";
 
 const links = [
-  ["experience", "Experience"],
-  ["projects", "Work"],
+  ["home", "Home"],
+  ["work", "Work"],
   ["about", "About"],
-  ["skills", "Skills"],
   ["contact", "Contact"],
 ];
 
-function Navbar({ theme, toggleTheme }) {
+function Navbar({ page, theme, toggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const themeLabel = theme === "dark" ? "Light mode" : "Dark mode";
 
   return (
     <nav className="navbar" aria-label="Main navigation" onKeyDown={(event) => {
@@ -18,7 +19,11 @@ function Navbar({ theme, toggleTheme }) {
         event.currentTarget.querySelector(".nav-menu-toggle")?.focus();
       }
     }}>
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#main-content" onClick={(event) => {
+        event.preventDefault();
+        setMenuOpen(false);
+        document.getElementById("main-content")?.focus();
+      }}>Skip to content</a>
       <div className="navbar-inner">
         <a href="#home" className="logo" onClick={() => setMenuOpen(false)}>
           Lukshan Sadeepa
@@ -26,13 +31,16 @@ function Navbar({ theme, toggleTheme }) {
 
         <div id="portfolio-navigation" className={menuOpen ? "nav-links nav-links-open" : "nav-links"}>
           {links.map(([id, label]) => (
-            <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label}</a>
+            <a key={id} href={`#${id}`} aria-current={page === id ? "page" : undefined} onClick={() => setMenuOpen(false)}>
+              {label}
+            </a>
           ))}
         </div>
 
         <div className="nav-controls">
-          <button className="theme-toggle" type="button" onClick={toggleTheme}>
-            {theme === "dark" ? "Light mode" : "Dark mode"}
+          <button className="theme-toggle" type="button" aria-label={themeLabel} onClick={toggleTheme}>
+            {theme === "dark" ? <FaSun aria-hidden="true" /> : <FaMoon aria-hidden="true" />}
+            <span>{themeLabel}</span>
           </button>
           <button
             className="nav-menu-toggle"

@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaFileExcel, FaDatabase, FaMicrosoft, FaChartBar } from "react-icons/fa";
+import { FaArrowRight, FaGithub, FaLinkedin, FaFileExcel, FaDatabase, FaMicrosoft, FaChartBar } from "react-icons/fa";
 import {
   SiMongodb,
   SiExpress,
@@ -29,7 +29,7 @@ import hotelEase from "../assets/projects/hotelease.webp";
 import eventPlanning from "../assets/projects/event-planning.webp";
 import mrTaxi from "../assets/projects/mr-taxi.webp";
 
-function Projects() {
+function Projects({ preview = false }) {
   const iconMap = {
     MongoDB: SiMongodb,
     Express: SiExpress,
@@ -182,15 +182,23 @@ function Projects() {
       image: mrTaxi
     }
   ];
+  const visibleProjects = preview ? projects.slice(0, 3) : projects;
+  const Heading = preview ? "h2" : "h1";
+  const ProjectTitle = preview ? "h3" : "h2";
 
   return (
-    <section id="projects">
-      <div className="section-header">
-        <h2>Featured Work</h2>
+    <section id={preview ? "selected-work" : "projects"} className="projects-section">
+      <div className="section-header projects-heading">
+        <Heading>{preview ? "Selected Work" : "Featured Work"}</Heading>
+        {preview && (
+          <a href="#work" className="all-projects-link">
+            All projects <FaArrowRight aria-hidden="true" />
+          </a>
+        )}
       </div>
 
       <div className="projects-grid">
-        {projects.map((project) => (
+        {visibleProjects.map((project) => (
           <article
             className="project-card"
             key={project.title}
@@ -205,7 +213,7 @@ function Projects() {
               />
             </div>}
 
-            <h3>{project.title}</h3>
+            <ProjectTitle className="project-title">{project.title}</ProjectTitle>
             <p className="project-description">{project.description}</p>
 
             {project.stack && (

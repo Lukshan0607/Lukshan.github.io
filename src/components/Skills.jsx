@@ -35,7 +35,7 @@
 
 function Skills() {
   return (
-    <section id="skills" className="skills-section">
+    <section id="skills" className="skills-section" tabIndex={-1}>
       <div className="section-header">
         <h2>Technical Skills</h2>
       </div>

@@ -2,7 +2,7 @@ function About() {
   return (
     <section id="about" className="about-section">
       <div className="section-header">
-        <h2>About</h2>
+        <h1>About</h1>
       </div>
 
       <div className="about-grid">
@@ -27,6 +27,7 @@ function About() {
           <h3>Background</h3>
           <ul>
             <li><a href="#experience">Internship experience</a></li>
+            <li><a href="#skills">Technical skills</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#certifications">Certifications</a></li>
           </ul>
