@@ -19,9 +19,8 @@ function About() {
             Node.js, Python, and Power BI.
           </p>
           <p>
-            I am seeking opportunities in Data Science, Business Analytics, and
-            Full Stack Development where I can apply technical expertise and
-            deliver measurable value.
+            I am currently an AI/ML Intern at Sri Lanka Telecom, where I work
+            on multi-agent workflows and integrate AI services with React.
           </p>
         </div>
 

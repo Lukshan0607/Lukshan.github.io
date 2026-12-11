@@ -51,6 +51,23 @@ function Projects() {
 
   const projects = [
     {
+      title: "Airline Delay Risk Prediction",
+      tags: ["Year 3, Semester 2", "Four-member team", "Fundamentals of Data Mining"],
+      stack: ["Python", "scikit-learn", "Flask"],
+      description:
+        "Compared four classification models and built a Flask web app that uses a random forest to estimate monthly arrival delay risk for airlines at U.S. airports.",
+      github: "https://github.com/chanakaekanayaka/FDM_Airline_Delay_Project"
+    },
+    {
+      title: "WareFlow AI",
+      tags: ["Year 3, Semester 2", "Four-member team", "Agentic AI"],
+      stack: ["Python", "LangGraph", "FastAPI", "React", "Qdrant"],
+      description:
+        "Built a multi-agent system for a simulated warehouse robot fleet. Agents assign orders, respond to operational exceptions, and check operating procedures using retrieval-augmented generation. A live dashboard shows fleet activity.",
+      github: "https://github.com/PasanUdara/WareFlowAI",
+      linkedin: "https://lnkd.in/p/gEny6uRk"
+    },
+    {
       title: "Student Performance Analytics (Individual Project)",
       tags: ["Python", "pandas", "scikit-learn", "Streamlit"],
       stack: ["Python", "Streamlit"],
@@ -172,7 +189,7 @@ function Projects() {
         {projects.map((project, index) => (
           <motion.div
             className="project-card"
-            key={index}
+            key={project.title}
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{
@@ -180,13 +197,13 @@ function Projects() {
               delay: index * 0.12
             }}
           >
-            <div className="project-card-image-wrapper">
+            {project.image && <div className="project-card-image-wrapper">
               <img
                 src={project.image}
                 alt={project.title}
                 className="project-card-image"
               />
-            </div>
+            </div>}
 
             <div className="project-card-top">
               <div className="project-chip">Featured</div>
