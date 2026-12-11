@@ -4,8 +4,7 @@ function Contact() {
   return (
     <section id="contact" className="contact-section">
       <div className="section-header">
-        <span className="section-label">Contact</span>
-        <h2>Send your message</h2>
+        <h2>Get in touch</h2>
       </div>
 
       <div className="contact-grid">
@@ -45,11 +44,7 @@ function Contact() {
         </form>
 
         <div className="contact-card card">
-          <h3>Contact details</h3>
-          <p>
-            Use the form to send me a message directly. If your browser opens a
-            new page, follow the service instructions to complete the submission.
-          </p>
+          <h3>Email and profiles</h3>
           <a className="contact-email" href="mailto:lukshansadeepa@gmail.com">
             lukshansadeepa@gmail.com
           </a>

@@ -2,36 +2,28 @@ function About() {
   return (
     <section id="about" className="about-section">
       <div className="section-header">
-        <p className="section-label">About Me</p>
-        <h2>Professional Summary</h2>
+        <h2>About</h2>
       </div>
 
       <div className="about-grid">
         <div className="card about-card">
           <p>
-            I am a motivated and detail-oriented undergraduate Data Science
-            student at SLIIT with strong experience in Full Stack Development,
-            Data Analytics, and Business Intelligence.
+            I’m pursuing a BSc (Hons) in Data Science at SLIIT. My project work
+            spans predictive modelling, data engineering, and full-stack development.
           </p>
           <p>
-            I enjoy building responsive web applications, analytical dashboards,
-            and data-driven systems using modern technologies like React,
-            Node.js, Python, and Power BI.
-          </p>
-          <p>
-            I am currently an AI/ML Intern at Sri Lanka Telecom, where I work
-            on multi-agent workflows and integrate AI services with React.
+            My coursework includes comparing classification models for airline
+            delay risk, a team project on warehouse robot coordination,
+            and an analysis of Bangkok’s short-term rental market.
           </p>
         </div>
 
         <div className="card about-card skills-summary">
-          <h3>Core Strengths</h3>
+          <h3>Background</h3>
           <ul>
-            <li>Full Stack Web Development</li>
-            <li>Data Analytics & BI Reporting</li>
-            <li>Machine Learning Fundamentals</li>
-            <li>Database Design & SQL</li>
-            <li>Problem Solving & Collaboration</li>
+            <li><a href="#experience">Internship experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
           </ul>
         </div>
       </div>

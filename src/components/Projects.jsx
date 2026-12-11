@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaFileExcel, FaDatabase, FaMicrosoft, FaChartBar } from "react-icons/fa";
 import {
   SiMongodb,
@@ -101,10 +100,10 @@ function Projects() {
     },
     {
       title: "Airbnb Data Analysis",
-      tags: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Power BI"],
-      stack: ["Python", "Power BI"],
+      tags: ["Data Engineering", "Market Analysis"],
+      stack: ["Python", "DuckDB", "XGBoost"],
       description:
-        "Explored Airbnb market data with preprocessing, feature engineering, and visual reports to uncover pricing, availability, and review insights.",
+        "Built a data pipeline and dimensional model for Bangkok short-term rental listings, then analysed occupancy, neighbourhood demand, and pricing.",
       github: "https://github.com/Lukshan0607/airbnb-analysis",
       linkedin: "https://www.linkedin.com/posts/lukshan-karunarathna-219b58320_datascience-machinelearning-python-ugcPost-7480214120391155712-thQ0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFFUEDUB5UZTuKrIdEtH2h--dEoFm9-gYzM",
       image: airbnbAnalysis
@@ -121,10 +120,10 @@ function Projects() {
     },
     {
       title: "Smart Campus Web Application (Group Project)",
-      tags: ["React", "Node.js", "MongoDB", "Campus"],
-      stack: ["MongoDB", "Express", "React", "Node.js"],
+      tags: ["Facility Booking", "Maintenance"],
+      stack: ["Spring Boot", "React", "MySQL"],
       description:
-        "Built a smart campus platform for students and staff to manage campus services and information in one place.",
+        "Developed a campus operations hub for booking rooms, labs, and equipment, reporting maintenance incidents, and managing requests by role.",
       github: "https://github.com/Lukshan0607/it3030-paf-2026-smart-campus-group-115",
       image: smartCampus
     },
@@ -148,11 +147,11 @@ function Projects() {
       image: habitGo
     },
     {
-      title: "AIT AI Therapist Mobile Application",
-      tags: ["Kotlin", "Android Studio", "AI", "Wellness"],
-      stack: ["Kotlin", "Android Studio"],
+      title: "AIT Wellness Companion UI",
+      tags: ["UI Design", "Wellness"],
+      stack: ["Android Studio", "Android XML"],
       description:
-        "Built an AI-assisted therapist app using Kotlin and Android Studio for mental wellness, conversation support, and mood tracking.",
+        "Designed Android screens for a wellness companion concept, including a conversation interface, mood check-ins, and screen navigation.",
       github: "https://github.com/Lukshan0607/MAD_Lab2",
       image: aiTherapist
     },
@@ -187,21 +186,14 @@ function Projects() {
   return (
     <section id="projects">
       <div className="section-header">
-        <span className="section-label">Projects</span>
         <h2>Featured Work</h2>
       </div>
 
       <div className="projects-grid">
-        {projects.map((project, index) => (
-          <motion.div
+        {projects.map((project) => (
+          <article
             className="project-card"
             key={project.title}
-            initial={{ opacity: 0, y: 60 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{
-              duration: 0.5,
-              delay: index * 0.12
-            }}
           >
             {project.image && <div className="project-card-image-wrapper">
               <img
@@ -213,9 +205,8 @@ function Projects() {
               />
             </div>}
 
-            <div className="project-card-top">
-              <div className="project-chip">Featured</div>
-            </div>
+            <h3>{project.title}</h3>
+            <p className="project-description">{project.description}</p>
 
             {project.stack && (
               <div className="project-stack-list">
@@ -223,18 +214,18 @@ function Projects() {
                   const Icon = iconMap[stackItem];
                   return (
                     <span key={stackItem} className="project-stack-item">
-                      {Icon ? <Icon /> : stackItem}
+                      {Icon && <Icon aria-hidden="true" />}
+                      {stackItem}
                     </span>
                   );
                 })}
               </div>
             )}
 
-            <h3>{project.title}</h3>
-            <p className="project-description">{project.description}</p>
-
             <div className="project-badges">
-              {project.tags.map((tag, idx) => (
+              {project.tags.filter((tag) => !project.stack.some(
+                (tool) => tool.toLowerCase() === tag.toLowerCase()
+              )).map((tag, idx) => (
                 <span key={idx} className="project-badge">
                   {tag}
                 </span>
@@ -275,7 +266,7 @@ function Projects() {
                 </a>
               )}
             </div>
-          </motion.div>
+          </article>
         ))}
       </div>
     </section>

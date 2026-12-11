@@ -29,14 +29,16 @@ function App() {
   return (
     <>
       <Navbar theme={theme} toggleTheme={toggleTheme} />
-      <Hero />
-      <About />
-      <Experience />
-      <Skills />
-      <Education />
-      <Projects />
-      <Certifications />
-      <Contact />
+      <main id="main-content" tabIndex={-1}>
+        <Hero />
+        <Experience />
+        <Projects />
+        <About />
+        <Skills />
+        <Education />
+        <Certifications />
+        <Contact />
+      </main>
       <Footer />
     </>
   );
