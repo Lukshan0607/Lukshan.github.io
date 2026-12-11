@@ -15,16 +15,20 @@ import {
   SiKotlin,
   SiAndroidstudio
 } from "react-icons/si";
-import spaImg from "../assets/projects/spa.svg";
-import BAImg from "../assets/projects/business-analytics.svg";
-import hrImg from "../assets/projects/hr-research.svg";
-import campusImg from "../assets/projects/smart-campus.svg";
-import ecoImg from "../assets/projects/eco-cycle.svg";
-import habitgoImg from "../assets/projects/habitgo.svg";
-import aiTherapistImg from "../assets/projects/ai-therapist.svg";
-import hotelEaseImg from "../assets/projects/hotelease.svg";
-import eventPlanningImg from "../assets/projects/event-planning.svg";
-import mrTaxiImg from "../assets/projects/mr-taxi.svg";
+import airlineDelay from "../assets/projects/airline-delay.webp";
+import wareFlow from "../assets/projects/wareflow.webp";
+import studentPerformance from "../assets/projects/student-performance.webp";
+import businessAnalytics from "../assets/projects/business-analytics.webp";
+import olistSales from "../assets/projects/olist-sales.webp";
+import airbnbAnalysis from "../assets/projects/airbnb-analysis.webp";
+import employeeTrust from "../assets/projects/employee-trust.webp";
+import smartCampus from "../assets/projects/smart-campus.webp";
+import ecoCycle from "../assets/projects/eco-cycle.webp";
+import habitGo from "../assets/projects/habitgo.webp";
+import aiTherapist from "../assets/projects/ai-therapist.webp";
+import hotelEase from "../assets/projects/hotelease.webp";
+import eventPlanning from "../assets/projects/event-planning.webp";
+import mrTaxi from "../assets/projects/mr-taxi.webp";
 
 function Projects() {
   const iconMap = {
@@ -56,7 +60,8 @@ function Projects() {
       stack: ["Python", "scikit-learn", "Flask"],
       description:
         "Compared four classification models and built a Flask web app that uses a random forest to estimate monthly arrival delay risk for airlines at U.S. airports.",
-      github: "https://github.com/chanakaekanayaka/FDM_Airline_Delay_Project"
+      github: "https://github.com/chanakaekanayaka/FDM_Airline_Delay_Project",
+      image: airlineDelay
     },
     {
       title: "WareFlow AI",
@@ -65,7 +70,8 @@ function Projects() {
       description:
         "Built a multi-agent system for a simulated warehouse robot fleet. Agents assign orders, respond to operational exceptions, and check operating procedures using retrieval-augmented generation. A live dashboard shows fleet activity.",
       github: "https://github.com/PasanUdara/WareFlowAI",
-      linkedin: "https://lnkd.in/p/gEny6uRk"
+      linkedin: "https://lnkd.in/p/gEny6uRk",
+      image: wareFlow
     },
     {
       title: "Student Performance Analytics (Individual Project)",
@@ -74,7 +80,7 @@ function Projects() {
       description:
         "Analyzed student performance data, built predictive models, and generated actionable insights for academic improvement.",
       github: "https://github.com/Lukshan0607/Student-Performance-Analytics",
-      image: spaImg
+      image: studentPerformance
     },
     {
       title: "Business Analytical Project",
@@ -82,7 +88,7 @@ function Projects() {
       stack: ["Power BI", "Excel", "Visual Studio", "SQL Server"],
       description:
         "Delivered business intelligence dashboards and analytics reports for data-driven decision making.",
-      image: BAImg
+      image: businessAnalytics
     },
     {
       title: "Olist E-Commerce Sales Analysis",
@@ -91,7 +97,7 @@ function Projects() {
       description:
         "Analyzed Brazilian Olist e-commerce data, built ETL workflows, and developed dashboards that highlight sales performance, customer behavior, and operational trends.",
       github: "https://github.com/Lukshan0607/olist-analyst-project",
-      image: BAImg
+      image: olistSales
     },
     {
       title: "Airbnb Data Analysis",
@@ -101,7 +107,7 @@ function Projects() {
         "Explored Airbnb market data with preprocessing, feature engineering, and visual reports to uncover pricing, availability, and review insights.",
       github: "https://github.com/Lukshan0607/airbnb-analysis",
       linkedin: "https://www.linkedin.com/posts/lukshan-karunarathna-219b58320_datascience-machinelearning-python-ugcPost-7480214120391155712-thQ0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFFUEDUB5UZTuKrIdEtH2h--dEoFm9-gYzM",
-      image: BAImg
+      image: airbnbAnalysis
     },
     {
       title: "HR Analytical Research Project",
@@ -111,7 +117,7 @@ function Projects() {
         "Analyzed employee trust and engagement data, producing statistical insights for transparent HR decision-making.",
       github: "https://github.com/Lukshan0607/employee-trust-statistical-analysis-y3-s1",
       linkedin: "https://www.linkedin.com/posts/lukshan-karunarathna-219b58320_datascience-statisticalmodeling-employeeengagement-ugcPost-7455539518390259713-zvbX/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFFUEDUB5UZTuKrIdEtH2h--dEoFm9-gYzM",
-      image: hrImg
+      image: employeeTrust
     },
     {
       title: "Smart Campus Web Application (Group Project)",
@@ -120,7 +126,7 @@ function Projects() {
       description:
         "Built a smart campus platform for students and staff to manage campus services and information in one place.",
       github: "https://github.com/Lukshan0607/it3030-paf-2026-smart-campus-group-115",
-      image: campusImg
+      image: smartCampus
     },
     {
       title: "Eco Cycle – Plastic Bottle Recycling System",
@@ -130,7 +136,7 @@ function Projects() {
         "Created a MERN stack recycling platform for inventory, collection, and recycling workflows.",
       github: "https://github.com/Lukshan0607/ECO-CYCLE",
       linkedin: "https://www.linkedin.com/posts/lukshan-karunarathna-219b58320_mernstack-mongodb-reactjs-ugcPost-7473270350236196864-K6BS/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFFUEDUB5UZTuKrIdEtH2h--dEoFm9-gYzM",
-      image: ecoImg
+      image: ecoCycle
     },
     {
       title: "HabitGo Mobile Application",
@@ -139,7 +145,7 @@ function Projects() {
       description:
         "Developed a mobile habit tracking app using Kotlin and Android Studio to help users build healthy routines and monitor progress.",
       github: "https://github.com/Lukshan0607/MAD_Lab3",
-      image: habitgoImg
+      image: habitGo
     },
     {
       title: "AIT AI Therapist Mobile Application",
@@ -148,7 +154,7 @@ function Projects() {
       description:
         "Built an AI-assisted therapist app using Kotlin and Android Studio for mental wellness, conversation support, and mood tracking.",
       github: "https://github.com/Lukshan0607/MAD_Lab2",
-      image: aiTherapistImg
+      image: aiTherapist
     },
     {
       title: "Hotel Booking Mobile App UI Design (HotelEase)",
@@ -157,7 +163,7 @@ function Projects() {
       description:
         "Designed a modern hotel booking app experience with clean UI and simple booking workflows.",
       github: "https://github.com/Lukshan0607/MAD_Lab1",
-      image: hotelEaseImg
+      image: hotelEase
     },
     {
       title: "Online Event Planning System",
@@ -165,7 +171,7 @@ function Projects() {
       stack: ["Java", "Bootstrap", "MySQL"],
       description:
         "Developed an event planning management system with user management and database-driven scheduling.",
-      image: eventPlanningImg
+      image: eventPlanning
     },
     {
       title: "Mr Taxi – Car Rental Web Application",
@@ -174,7 +180,7 @@ function Projects() {
       description:
         "Built a complete car rental web application with responsive frontend and backend booking management.",
       github: "https://github.com/Shalitha-Lakshan/IWT-Project",
-      image: mrTaxiImg
+      image: mrTaxi
     }
   ];
 
@@ -200,7 +206,9 @@ function Projects() {
             {project.image && <div className="project-card-image-wrapper">
               <img
                 src={project.image}
-                alt={project.title}
+                alt=""
+                loading="lazy"
+                decoding="async"
                 className="project-card-image"
               />
             </div>}
