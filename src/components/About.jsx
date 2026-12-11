@@ -8,13 +8,18 @@ function About() {
       <div className="about-grid">
         <div className="card about-card">
           <p>
-            I’m pursuing a BSc (Hons) in Data Science at SLIIT. My project work
-            spans predictive modelling, data engineering, and full-stack development.
+            I’m a Data Science undergraduate at SLIIT with hands-on experience
+            in full-stack development, data analytics, and business intelligence.
           </p>
           <p>
-            My coursework includes comparing classification models for airline
-            delay risk, a team project on warehouse robot coordination,
-            and an analysis of Bangkok’s short-term rental market.
+            I build responsive web applications with React and Node.js, analyse
+            data with Python, and create Power BI dashboards that make findings
+            easier to explore.
+          </p>
+          <p>
+            As an AI/ML Intern at Sri Lanka Telecom, I’m helping migrate n8n
+            workflows to Python and LangGraph for multi-agent orchestration
+            and improving how the React frontend connects to backend AI services.
           </p>
         </div>
 

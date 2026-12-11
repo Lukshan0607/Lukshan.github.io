@@ -1,17 +1,42 @@
 import profile from "../assets/profile.jpg";
 import cv from "../assets/cv.pdf";
 import { FaArrowDown, FaDownload, FaGithub, FaLinkedin } from "react-icons/fa";
+import { useReducedMotion } from "framer-motion";
+import { TypeAnimation } from "react-type-animation";
+
+const focusAreas = [
+  "Data Science", 1400,
+  "Machine Learning", 1400,
+  "Full-Stack Development", 1400,
+  "Data Science",
+];
 
 function Hero() {
+  const reduceMotion = useReducedMotion();
+
   return (
     <section id="home" className="hero-section">
       <div className="hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">AI/ML Intern at Sri Lanka Telecom</p>
           <h1 className="hero-heading">Lukshan Sadeepa</h1>
           <p className="hero-intro">
             I study Data Science at SLIIT and build machine learning models,
             multi-agent workflows, and web applications that put them to use.
+          </p>
+          <p className="hero-focus">
+            <span className="sr-only">Data Science, Machine Learning, and Full-Stack Development</span>
+            <span aria-hidden="true">
+              {reduceMotion ? "Data Science" : (
+                <TypeAnimation
+                  sequence={focusAreas}
+                  speed={55}
+                  deletionSpeed={70}
+                  cursor={false}
+                  wrapper="span"
+                  className="hero-typing"
+                />
+              )}
+            </span>
           </p>
           <div className="hero-actions">
             <a href="#projects" className="btn btn-primary">

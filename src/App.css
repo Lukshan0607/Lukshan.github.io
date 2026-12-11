@@ -285,14 +285,22 @@ a {
   max-width: 680px;
 }
 
-.eyebrow {
+.hero-focus {
+  min-height: 1.5em;
+  margin-top: 18px;
+  color: var(--text);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.hero-typing::after {
+  content: "";
   display: inline-block;
-  margin-bottom: 20px;
-  color: var(--primary);
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-size: 0.8rem;
+  height: 0.9em;
+  margin-inline-start: 0.15em;
+  border-inline-start: 2px solid var(--primary);
+  vertical-align: -0.05em;
 }
 
 .hero-intro {
@@ -463,6 +471,10 @@ a {
 
 .about-card {
   padding: 30px;
+}
+
+.about-card p + p {
+  margin-top: 1em;
 }
 
 .skill-groups {
