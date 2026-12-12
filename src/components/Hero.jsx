@@ -1,4 +1,4 @@
-import profile from "../assets/profile.jpg";
+import profile from "../assets/profile-professional.jpg";
 import cv from "../assets/cv.pdf";
 import { FaArrowRight, FaDownload, FaGithub, FaLinkedin } from "react-icons/fa";
 import { useReducedMotion } from "framer-motion";
