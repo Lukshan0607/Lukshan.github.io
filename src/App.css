@@ -493,6 +493,11 @@ a {
   display: block;
 }
 
+.project-card-video {
+  object-fit: contain;
+  background: #111b22;
+}
+
 .project-stack-list {
   display: flex;
   flex-wrap: wrap;

@@ -16,6 +16,7 @@ import {
 } from "react-icons/si";
 import airlineDelay from "../assets/projects/airline-delay.webp";
 import wareFlow from "../assets/projects/wareflow.webp";
+import wareFlowVideo from "../assets/projects/wareflow-demo.mp4";
 import studentPerformance from "../assets/projects/student-performance.webp";
 import businessAnalytics from "../assets/projects/business-analytics.webp";
 import olistSales from "../assets/projects/olist-sales.webp";
@@ -70,7 +71,8 @@ function Projects({ preview = false }) {
         "Built a multi-agent system for a simulated warehouse robot fleet. Agents assign orders, respond to operational exceptions, and check operating procedures using retrieval-augmented generation. A live dashboard shows fleet activity.",
       github: "https://github.com/PasanUdara/WareFlowAI",
       linkedin: "https://lnkd.in/p/gEny6uRk",
-      image: wareFlow
+      image: wareFlow,
+      video: wareFlowVideo
     },
     {
       title: "Student Performance Analytics (Individual Project)",
@@ -203,7 +205,21 @@ function Projects({ preview = false }) {
             className="project-card"
             key={project.title}
           >
-            {project.image && <div className="project-card-image-wrapper">
+            {project.video ? (
+              <div className="project-card-image-wrapper">
+                <video
+                  aria-label={`${project.title} demo`}
+                  className="project-card-image project-card-video"
+                  controls
+                  playsInline
+                  preload="none"
+                  poster={project.image}
+                >
+                  <source src={project.video} type="video/mp4" />
+                  <a href={project.video}>Open the demo video</a>
+                </video>
+              </div>
+            ) : project.image && <div className="project-card-image-wrapper">
               <img
                 src={project.image}
                 alt=""
